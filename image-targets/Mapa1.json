@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 63,
+    "left": 0,
+    "width": 700,
+    "height": 933,
+    "isRotated": true,
+    "originalWidth": 700,
+    "originalHeight": 1067
+  },
+  "imagePath": "image-targets/Mapa1_luminance.png",
+  "metadata": null,
+  "name": "Mapa1",
+  "resources": {
+    "originalImage": "Mapa1_original.png",
+    "croppedImage": "Mapa1_cropped.png",
+    "thumbnailImage": "Mapa1_thumbnail.png",
+    "luminanceImage": "Mapa1_luminance.png"
+  },
+  "created": 1797361816397,
+  "updated": 1797361835093
+}

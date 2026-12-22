@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 33,
+    "left": 0,
+    "width": 1000,
+    "height": 1333,
+    "isRotated": true,
+    "originalWidth": 1000,
+    "originalHeight": 1400
+  },
+  "imagePath": "image-targets/MapaReal2_luminance.png",
+  "metadata": null,
+  "name": "MapaReal2",
+  "resources": {
+    "originalImage": "MapaReal2_original.png",
+    "croppedImage": "MapaReal2_cropped.png",
+    "thumbnailImage": "MapaReal2_thumbnail.png",
+    "luminanceImage": "MapaReal2_luminance.png"
+  },
+  "created": 1797456125100,
+  "updated": 1797456125100
+}

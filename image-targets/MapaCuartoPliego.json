@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 33,
+    "left": 0,
+    "width": 700,
+    "height": 933,
+    "isRotated": true,
+    "originalWidth": 700,
+    "originalHeight": 1000
+  },
+  "imagePath": "image-targets/MapaCuartoPliego_luminance.png",
+  "metadata": null,
+  "name": "MapaCuartoPliego",
+  "resources": {
+    "originalImage": "MapaCuartoPliego_original.png",
+    "croppedImage": "MapaCuartoPliego_cropped.png",
+    "thumbnailImage": "MapaCuartoPliego_thumbnail.png",
+    "luminanceImage": "MapaCuartoPliego_luminance.png"
+  },
+  "created": 1797613363037,
+  "updated": 1797613363037
+}

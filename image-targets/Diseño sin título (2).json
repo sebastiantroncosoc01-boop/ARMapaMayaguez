@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 66,
+    "left": 0,
+    "width": 700,
+    "height": 933,
+    "isRotated": true,
+    "originalWidth": 700,
+    "originalHeight": 1067
+  },
+  "imagePath": "image-targets/Diseño sin título (2)_luminance.png",
+  "metadata": null,
+  "name": "Diseño sin título (2)",
+  "resources": {
+    "originalImage": "Diseño sin título (2)_original.png",
+    "croppedImage": "Diseño sin título (2)_cropped.png",
+    "thumbnailImage": "Diseño sin título (2)_thumbnail.png",
+    "luminanceImage": "Diseño sin título (2)_luminance.png"
+  },
+  "created": 1797366835154,
+  "updated": 1797366835154
+}
